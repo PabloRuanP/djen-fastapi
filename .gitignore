@@ -1,0 +1,27 @@
+# Virtual environment
+venv/
+.env
+
+# Python cache e bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# SQLite database
+*.db
+
+# Logs
+*.log
+
+# Docker
+*.log
+*.pid
+docker-compose.override.yml
+
+# IDEs / OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db

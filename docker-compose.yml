@@ -1,0 +1,12 @@
+services:
+  djen-api:
+    build: .
+    container_name: fastapi-djen
+    ports:
+      - "8008:8008"
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+    env_file:
+      - .env
+    restart: unless-stopped

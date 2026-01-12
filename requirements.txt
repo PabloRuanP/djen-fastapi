@@ -1,0 +1,7 @@
+fastapi[standard]
+uvicorn
+sqlalchemy
+apscheduler
+requests
+python-dotenv
+pydantic
